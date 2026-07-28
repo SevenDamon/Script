@@ -1,0 +1,4 @@
+*-transparent/
+.launcher-test-*/
+.release-test-*/
+.tmp-*/
